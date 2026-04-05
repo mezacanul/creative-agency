@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "items": {
+      "about": "About",
+      "services": "Services",
+      "projects": "Projects"
+    },
+    "button": "Schedule a Call"
+  },
+  "hero": {
+    "title": "Branding & website design agency",
+    "description": "We specialize in visual storytelling by creating cohesive brand and website design solutions for small businesses, giving lasting impressions to audiences in a digital world.",
+    "button": "Learn More"
+  },
+  "about": {
+    "title": {
+      "first": "Design",
+      "second": "is strategic."
+    },
+    "description": "A well-crafted design strategy consistently produces desired business outcomes and brand awareness. We are firm believers that success lies in creative collaboration with our clients.",
+    "button": "Schedule a Call"
+  },
+  "services": {
+    "title": "Our approach for creating a winning brand",
+    "items": {
+      "01": {
+        "number": "01",
+        "title": "Brand Strategy",
+        "description": "Brand strategy is critical for long-term success. Outshining competitors and capturing the target audience are key."
+      },
+      "02": {
+        "number": "02",
+        "title": "Brand Design",
+        "description": "Keeping the brand design unique and meaningful helps in communicating the brand's timeless value effectively."
+      },
+      "03": {
+        "number": "03",
+        "title": "Web Design",
+        "description": "A beautifully crafted website is the best tool for brand awareness, and ultimately results in increased revenues."
+      }
+    }
+  },
+  "projects": {
+    "naming_and_guidelines": {
+      "title": "Brand naming & guidelines",
+      "project": {
+        "title": "Lean Product Roadmap",
+        "about": "2023 Project"
+      }
+    },
+    "identity_and_merchandise": {
+      "title": "Brand identity & merchandise",
+      "project": {
+        "title": "New Majestic Hotel",
+        "about": "2024 Project"
+      }
+    },
+    "identity_and_web_design": {
+      "title": "Brand identity & web design",
+      "project": {
+        "title": "Crypto Dashboard",
+        "about": "2025 Project"
+      }
+    }
+  },
+  "footer": {
+    "title": "Let's build something great together.",
+    "button": "Schedule a Call"
+  }
+}

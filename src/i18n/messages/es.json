@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "items": ["Acerca de", "Servicios", "Proyectos"],
+    "button": "Contactanos"
+  },
+  "hero": {
+    "title": "Agencia de branding y diseño web",
+    "description": "Nos especializamos en storytelling visual creando soluciones integrales de branding y diseño web para pequeñas y medianas empresas, generando impresiones duraderas en tu audiencia en un mundo digital.",
+    "button": "Más información"
+  },
+  "about": {
+    "title": ["Diseño", " es estrategia."],
+    "description": "Una estrategia de diseño bien elaborada produce los resultados comerciales deseados y una clara representación de marca. Creemos firmemente que el éxito se encuentra en la colaboración creativa con nuestros clientes.",
+    "button": "Contactanos"
+  },
+  "services": {
+    "title": "Nuestro enfoque para crear un branding impresionante",
+    "items": [
+      {
+        "number": "01",
+        "title": "Estrategia de Marca",
+        "description": "La estrategia de marca es esencial para el éxito a largo plazo. Brillar entre los competidores y captar el público objetivo son claves."
+      },
+      {
+        "number": "02",
+        "title": "Diseño de Marca",
+        "description": "Tener un diseño de marca único y sobresaliente ayuda a comunicar el valor de la empresa de manera efectiva."
+      },
+      {
+        "number": "03",
+        "title": "Diseño Web",
+        "description": "Un sitio web bien diseñado es la mejor herramienta para aumentar la representación de tu marca y consecuentemente, aumentar tus ingresos."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "Naming & Guías de Marca",
+      "image": "bg-[url('/images/desktop/image-slide-1.jpg')] bg-cover bg-center",
+      "project": {
+        "title": "Planificación de Productos Ideales",
+        "about": "Proyecto 2023"
+      }
+    },
+    {
+      "title": "Identidad de Marca",
+      "image": "bg-[url('/images/desktop/image-slide-2.jpg')] bg-cover bg-center",
+      "project": {
+        "title": "Nuevo Hotel Majestic",
+        "about": "Proyecto 2024"
+      }
+    },
+    {
+      "title": "Identidad de Marca & Diseño Web",
+      "image": "bg-[url('/images/desktop/image-slide-3.jpg')] bg-cover bg-center",
+      "project": {
+        "title": "Panel de Crypto",
+        "about": "Proyecto 2025"
+      }
+    }
+  ],
+  "footer": {
+    "title": "Construyamos algo grandioso juntos.",
+    "button": "Contactanos"
+  }
+}

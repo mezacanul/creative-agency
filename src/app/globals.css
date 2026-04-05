@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-commissioner: var(--next-font-commissioner),
+    sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-commissioner);
+    scroll-behavior: smooth;
+  }
+  * {
+    letter-spacing: 0px;
+  }
+}
+@theme {
+  --color-neutral-950: #000000;
+  --color-neutral-900: #191921;
+  --color-neutral-100: #f0f0f0;
+  --color-neutral-0: #ffffff;
+  --color-red-500: #f94f4f;
+  --color-red-300: #ff9393;
+  --color-zinc-700: #434356;
+  --gradient-to-right: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    #ffffff 100%
+  );
+  --gradient-to-top: linear-gradient(
+    180deg,
+    #000000 0%,
+    #000000 100%
+  );
+}
+
+@layer utilities {
+  .px-container {
+    @apply px-[1.3rem] sm:px-[3rem] lg:px-[10rem];
+  }
+
+  .overlay-to-top {
+    @apply absolute inset-0 bg-linear-to-t from-black to-transparent;
+  }
+
+  /* .overlay-to-right {
+      @apply absolute inset-0;
+      background: var(--gradient-to-right);
+  } */
+}
+
+@layer utilities {
+  .text-1 {
+    @apply text-[45px]/[110%] sm:text-[67px]/[110%] lg:text-[80px]/[110%] font-extrabold;
+  }
+
+  .text-2 {
+    @apply text-[32px]/[115%] sm:text-[43px]/[115%] lg:text-[56px]/[115%] font-extrabold;
+  }
+
+  .text-3 {
+    @apply text-[35px]/[100%] sm:text-[40px]/[100%] font-extrabold;
+  }
+
+  .text-4 {
+    @apply text-[32px]/[125%] font-extrabold;
+  }
+
+  .text-5 {
+    @apply text-[20px]/[160%] font-extrabold;
+  }
+
+  .text-6-bold {
+    @apply text-[18px]/[125%] font-bold;
+  }
+  .text-6-regular {
+    @apply text-[16px]/[175%] lg:text-[18px]/[175%] font-normal;
+  }
+
+  .text-7-bold {
+    @apply text-[16px]/[125%] font-bold;
+  }
+  .text-7-regular {
+    @apply text-[16px]/[175%] sm:text-[18px]/[200%] font-normal;
+  }
+
+  .text-8-bold {
+    @apply text-[15px]/[120%] font-bold;
+  }
+  .text-8-regular {
+    @apply text-[15px]/[165%] font-normal;
+  }
+}
