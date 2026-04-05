@@ -1,66 +1,70 @@
 {
   "nav": {
-    "items": ["Acerca de", "Servicios", "Proyectos"],
-    "button": "Contactanos"
+    "items": {
+      "about": "Acerca de",
+      "services": "Servicios",
+      "projects": "Proyectos"
+    },
+    "button": "Agendar una llamada"
   },
   "hero": {
     "title": "Agencia de branding y diseño web",
-    "description": "Nos especializamos en storytelling visual creando soluciones integrales de branding y diseño web para pequeñas y medianas empresas, generando impresiones duraderas en tu audiencia en un mundo digital.",
-    "button": "Más información"
+    "description": "Nos especializamos en la narrativa visual creando soluciones coherentes de marca y diseño web para pequeñas empresas, dejando impresiones duraderas en un mundo digital.",
+    "button": "Saber más"
   },
   "about": {
-    "title": ["Diseño", " es estrategia."],
-    "description": "Una estrategia de diseño bien elaborada produce los resultados comerciales deseados y una clara representación de marca. Creemos firmemente que el éxito se encuentra en la colaboración creativa con nuestros clientes.",
-    "button": "Contactanos"
+    "title": {
+      "first": "El diseño",
+      "second": "es estratégico."
+    },
+    "description": "Una estrategia de diseño bien elaborada produce de forma constante los resultados empresariales deseados y el reconocimiento de marca. Creemos firmemente que el éxito reside en la colaboración creativa con nuestros clientes.",
+    "button": "Agendar una llamada"
   },
   "services": {
-    "title": "Nuestro enfoque para crear un branding impresionante",
-    "items": [
-      {
+    "title": "Nuestro enfoque para crear una marca ganadora",
+    "items": {
+      "01": {
         "number": "01",
-        "title": "Estrategia de Marca",
-        "description": "La estrategia de marca es esencial para el éxito a largo plazo. Brillar entre los competidores y captar el público objetivo son claves."
+        "title": "Estrategia de marca",
+        "description": "La estrategia de marca es clave para el éxito a largo plazo. Destacar frente a la competencia y captar al público objetivo son prioridades."
       },
-      {
+      "02": {
         "number": "02",
-        "title": "Diseño de Marca",
-        "description": "Tener un diseño de marca único y sobresaliente ayuda a comunicar el valor de la empresa de manera efectiva."
+        "title": "Diseño de marca",
+        "description": "Mantener el diseño de marca único y significativo ayuda a comunicar de forma efectiva el valor atemporal de la marca."
       },
-      {
+      "03": {
         "number": "03",
-        "title": "Diseño Web",
-        "description": "Un sitio web bien diseñado es la mejor herramienta para aumentar la representación de tu marca y consecuentemente, aumentar tus ingresos."
+        "title": "Diseño web",
+        "description": "Un sitio web cuidadosamente diseñado es la mejor herramienta para el reconocimiento de marca y, en última instancia, incrementa los ingresos."
       }
-    ]
+    }
   },
-  "projects": [
-    {
-      "title": "Naming & Guías de Marca",
-      "image": "bg-[url('/images/desktop/image-slide-1.jpg')] bg-cover bg-center",
+  "projects": {
+    "naming_and_guidelines": {
+      "title": "Nombramiento de marca y directrices",
       "project": {
-        "title": "Planificación de Productos Ideales",
+        "title": "Lean Product Roadmap",
         "about": "Proyecto 2023"
       }
     },
-    {
-      "title": "Identidad de Marca",
-      "image": "bg-[url('/images/desktop/image-slide-2.jpg')] bg-cover bg-center",
+    "identity_and_merchandise": {
+      "title": "Identidad de marca y merchandising",
       "project": {
-        "title": "Nuevo Hotel Majestic",
+        "title": "New Majestic Hotel",
         "about": "Proyecto 2024"
       }
     },
-    {
-      "title": "Identidad de Marca & Diseño Web",
-      "image": "bg-[url('/images/desktop/image-slide-3.jpg')] bg-cover bg-center",
+    "identity_and_web_design": {
+      "title": "Identidad de marca y diseño web",
       "project": {
-        "title": "Panel de Crypto",
+        "title": "Crypto Dashboard",
         "about": "Proyecto 2025"
       }
     }
-  ],
+  },
   "footer": {
-    "title": "Construyamos algo grandioso juntos.",
-    "button": "Contactanos"
+    "title": "Construyamos juntos algo grandioso.",
+    "button": "Agendar una llamada"
   }
 }

@@ -1,1 +1,70 @@
-{}
+{
+  "nav": {
+    "items": {
+      "about": "À propos",
+      "services": "Services",
+      "projects": "Projets"
+    },
+    "button": "Planifier un appel"
+  },
+  "hero": {
+    "title": "Agence de branding et de design web",
+    "description": "Nous sommes spécialisés dans le récit visuel en créant des solutions cohérentes de marque et de site web pour les petites entreprises, pour marquer durablement les esprits dans un monde numérique.",
+    "button": "En savoir plus"
+  },
+  "about": {
+    "title": {
+      "first": "Le design",
+      "second": "est stratégique."
+    },
+    "description": "Une stratégie de design bien pensée produit durablement les résultats commerciaux souhaités et la notoriété de marque. Nous croyons fermement que la réussite passe par une collaboration créative avec nos clients.",
+    "button": "Planifier un appel"
+  },
+  "services": {
+    "title": "Notre approche pour créer une marque gagnante",
+    "items": {
+      "01": {
+        "number": "01",
+        "title": "Stratégie de marque",
+        "description": "La stratégie de marque est essentielle à la réussite sur le long terme. Se démarquer de la concurrence et toucher le public cible sont des enjeux clés."
+      },
+      "02": {
+        "number": "02",
+        "title": "Design de marque",
+        "description": "Un design de marque unique et porteur de sens permet de communiquer efficacement la valeur intemporelle de la marque."
+      },
+      "03": {
+        "number": "03",
+        "title": "Design web",
+        "description": "Un site web soigneusement conçu est le meilleur levier de notoriété de marque et se traduit à terme par une hausse des revenus."
+      }
+    }
+  },
+  "projects": {
+    "naming_and_guidelines": {
+      "title": "Nommage de marque et charte graphique",
+      "project": {
+        "title": "Lean Product Roadmap",
+        "about": "Projet 2023"
+      }
+    },
+    "identity_and_merchandise": {
+      "title": "Identité de marque et produits dérivés",
+      "project": {
+        "title": "New Majestic Hotel",
+        "about": "Projet 2024"
+      }
+    },
+    "identity_and_web_design": {
+      "title": "Identité de marque et design web",
+      "project": {
+        "title": "Crypto Dashboard",
+        "about": "Projet 2025"
+      }
+    }
+  },
+  "footer": {
+    "title": "Construisons ensemble quelque chose de grand.",
+    "button": "Planifier un appel"
+  }
+}
