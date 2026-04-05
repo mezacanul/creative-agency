@@ -1,13 +1,20 @@
 import ButtonSolid from "../common/ButtonSolid";
 import { useTranslations } from "next-intl";
+import { content } from "@/data/content";
+import Image from "next/image";
 
 export default function Hero() {
   const t = useTranslations("hero");
+  const { images } = content;
   return (
     <div className="h-[88vh] sm:h-[85vh] lg:h-[83vh] relative">
-      <img
-        src="/images/desktop/image-hero.jpg"
+      <Image
+        src={`/images/${images.hero}`}
+        alt="Hero"
         className="sm:block relative sm:absolute object-[70%] top-0 right-0 h-[28vh] sm:h-full w-full sm:w-[80%] lg:w-[60%] object-cover"
+        width={1000}
+        height={1000}
+        loading="eager"
       />
       <div className="hidden sm:block absolute top-0 right-0 h-full w-full sm:w-[80%] lg:w-[60%] bg-linear-to-r from-white via-white/90 via-25% to-transparent" />
 
@@ -17,7 +24,7 @@ export default function Hero() {
           <p className="text-7-regular w-full sm:w-[85%] lg:w-[80%]">
             {t("description")}
           </p>
-          <div className="w-[10rem] flex text-white">
+          <div className=" flex text-white">
             <ButtonSolid color="red">
               {t("button")}
             </ButtonSolid>

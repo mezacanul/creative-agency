@@ -1,12 +1,13 @@
 "use client";
 import { useState } from "react";
+import Image from "next/image";
 import { cn } from "@/utils/cn";
 import { useTranslations } from "next-intl";
 import { content } from "@/data/content";
 
 export default function Projects() {
   const t = useTranslations("projects");
-  const { projects } = content;
+  const { projects, images } = content;
   const [currentIndex, setCurrentIndex] = useState(0);
 
   function handleChange(type: "previous" | "next") {
@@ -38,17 +39,23 @@ export default function Projects() {
           {t(`${projects[currentIndex].id}.title`)}
         </h2>
         <div className="flex items-center gap-5 w-full">
-          <img
-            src="/images/desktop/icon-arrow-previous.svg"
+          <Image
+            src={`/images/${images.arrowPrevious}`}
             alt="Arrow Left"
-            className="cursor-pointer hover:scale-[110%] transition-all duration-300"
+            className="cursor-pointer w-[3rem] h-[3rem] hover:scale-[110%] transition-all duration-300"
             onClick={() => handleChange("previous")}
+            width={1000}
+            height={1000}
+            loading="eager"
           />
-          <img
-            src="/images/desktop/icon-arrow-next.svg"
+          <Image
+            src={`/images/${images.arrowNext}`}
             alt="Arrow Right"
-            className="cursor-pointer hover:scale-[110%] transition-all duration-300"
+            className="cursor-pointer w-[3rem] h-[3rem] hover:scale-[110%] transition-all duration-300"
             onClick={() => handleChange("next")}
+            width={1000}
+            height={1000}
+            loading="eager"
           />
         </div>
       </div>
@@ -59,7 +66,7 @@ export default function Projects() {
           "w-full sm:w-[55%] h-full relative bg-cover bg-center"
         )}
         style={{
-          backgroundImage: `url(/images/desktop/${projects[currentIndex].bg})`,
+          backgroundImage: `url(/images/${projects[currentIndex].bg})`,
         }}
       >
         <div className="overlay-to-top" />
@@ -78,10 +85,13 @@ export default function Projects() {
       </div>
 
       {/* Wave */}
-      <img
-        src="/images/desktop/bg-pattern-wave-white.svg"
+      <Image
+        src={`/images/${images.waveWhite}`}
         alt="About"
         className="hidden sm:block absolute z-20 top-1/5 translate-y-1/5 left-[48%] sm:w-16 lg:w-28"
+        width={1000}
+        height={1000}
+        loading="eager"
       />
     </div>
   );

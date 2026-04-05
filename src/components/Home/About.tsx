@@ -1,8 +1,11 @@
 import { useTranslations } from "next-intl";
 import { cn } from "@/utils/cn";
+import { content } from "@/data/content";
+import Image from "next/image";
 
 export default function About() {
   const t = useTranslations("about");
+  const { images } = content;
   return (
     <div
       id="about"
@@ -13,10 +16,13 @@ export default function About() {
     >
       {/* Image  */}
       <div className="relative">
-        <img
-          src="/images/desktop/image-strategic.jpg"
+        <Image
+          src={`/images/${images.about}`}
           alt="Strategic Design"
           className="w-full h-[30vh] sm:h-[85vh] lg:h-screen object-cover"
+          width={1000}
+          height={1000}
+          loading="eager"
         />
         <div className="overlay-to-top" />
       </div>
@@ -36,10 +42,13 @@ export default function About() {
       </div>
 
       {/* Wave */}
-      <img
-        src="/images/desktop/bg-pattern-wave-red.svg"
+      <Image
+        src={`/images/${images.waveRed}`}
         alt="About"
         className="absolute top-[34%] lg:top-[25%] left-[5%] sm:left-[49%] lg:left-[51%] w-14 sm:w-16 lg:w-28"
+        width={1000}
+        height={1000}
+        loading="eager"
       />
 
       {/* Red Overlay */}
