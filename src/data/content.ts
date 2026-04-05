@@ -2,6 +2,7 @@ export const content = {
   nav: {
     items: ["about", "services", "projects"],
   },
+  services: ["01", "02", "03"],
   projects: [
     {
       id: "naming_and_guidelines",
