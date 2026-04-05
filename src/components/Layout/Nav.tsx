@@ -1,6 +1,7 @@
 import { content } from "@/data/content";
 import ButtonSolid from "../common/ButtonSolid";
 import { useTranslations } from "next-intl";
+import LangSwitcher from "./LangSwitcher";
 
 export default function Nav() {
   const { items } = content.nav;
@@ -16,6 +17,7 @@ export default function Nav() {
           {t(`items.${item}`)}
         </a>
       ))}
+      <LangSwitcher />
       <ButtonSolid>{t("button")}</ButtonSolid>
     </nav>
   );

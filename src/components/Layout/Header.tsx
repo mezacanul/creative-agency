@@ -8,7 +8,7 @@ export default function Header() {
     <header
       className={cn(
         "relative grid h-[12vh] sm:h-[15vh] lg:h-[17vh]",
-        "grid-cols-1 sm:grid-cols-[4fr_6fr] lg:grid-cols-[6fr_5fr]"
+        "grid-cols-1 sm:grid-cols-[4fr_6fr] lg:grid-cols-[6fr_6fr]"
       )}
     >
       <div className="bg-white h-full" />
@@ -17,7 +17,7 @@ export default function Header() {
       <div
         className={cn(
           "absolute flex sm:grid items-center justify-between sm:justify-start inset-0 px-container w-full h-full",
-          "grid-cols-1 sm:grid-cols-[5fr_8fr] lg:grid-cols-[8fr_6fr]"
+          "grid-cols-1 sm:grid-cols-[5fr_8fr] lg:grid-cols-[8fr_7fr]"
         )}
       >
         <Logo />

@@ -5,11 +5,13 @@ import { FiMenu } from "react-icons/fi";
 import { useState } from "react";
 import { content } from "@/data/content";
 import { useTranslations } from "next-intl";
+import ButtonSolid from "../common/ButtonSolid";
+import LangSwitcher from "./LangSwitcher";
 
 export default function NavMobile() {
   const [isOpen, setIsOpen] = useState(false);
   const { items } = content.nav;
-  const t = useTranslations("nav.items");
+  const t = useTranslations("nav");
 
   return (
     <div className="relative">
@@ -38,7 +40,7 @@ export default function NavMobile() {
             className={cn(
               "w-[100vw]",
               "flex flex-col items-center justify-around",
-              "bg-neutral-900 py-5 gap-3"
+              "bg-neutral-900 py-5 gap-5"
             )}
           >
             {items.map((item, index) => (
@@ -48,9 +50,13 @@ export default function NavMobile() {
                 href={`#${items[index]}`}
                 onClick={() => setIsOpen(false)}
               >
-                {t(item)}
+                {t(`items.${item}`)}
               </a>
             ))}
+            <LangSwitcher />
+            <ButtonSolid color="red">
+              {t("button")}
+            </ButtonSolid>
           </nav>
         </div>
       )}
